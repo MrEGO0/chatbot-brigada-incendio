@@ -1,0 +1,16 @@
+[project]
+name = "chatbot-brigada-incendio"
+version = "1.0.0"
+description = "API Flask para chatbot especializado em brigada de incêndio."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "Flask>=3.1,<4.0",
+    "flask-cors>=5.0,<6.0",
+    "openai>=1.60,<3.0",
+    "gunicorn>=23.0,<24.0",
+    "python-dotenv>=1.0,<2.0",
+]
+
+[tool.uv]
+package = false
